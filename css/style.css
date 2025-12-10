@@ -1,0 +1,58 @@
+h1{
+    text-align: center;
+    color: lightcoral;
+    font-size: 70px;
+    font-family: monospace;
+}
+
+.blogCard{
+    width: 300px;
+    padding: 20px;
+    margin: 5px;
+    display: inline-block;
+    border-radius: 8px;
+}
+
+.blogCard.blue{
+    background-color: lightblue;
+}
+
+
+.blogCard.red{
+    background-color: lightcoral;
+}
+
+.blogContainer{
+    margin: 0 auto;
+    display: block;
+    width: fit-content;
+}
+
+.blogContainer .blogCard h2{
+    text-align: center;
+}
+
+.blogContainer .blogCard p{
+    text-align: justify;
+}
+
+.blogContainer .blogCard a{
+ text-decoration: none;
+ background: #000;   
+ color: white;
+ display: inline-block;
+ width: 100px;
+ height: 50px;
+ text-align: center;
+ line-height: 50px;
+ border-radius: 0px;
+ border: 0px solid #000;
+ transition: 500ms ease;
+}
+
+.blogContainer .blogCard a:hover{
+    background-color: transparent;
+ border-radius: 10px;
+    border: 1px dashed #000;
+    color: #000;
+}
